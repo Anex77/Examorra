@@ -8,8 +8,8 @@
 **Version:** 1.0
 
 > This document is self-contained. It describes the project without exposing
-> source code, credentials or database records. Source code is maintained in a
-> **private source-code repository — access restricted to authorised users**.
+> source code, credentials or database records. The source code is maintained
+> in a **proprietary repository that is publicly readable but not open source**.
 > Access to the repository is not required to understand this document.
 
 ---

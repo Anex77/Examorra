@@ -21,18 +21,18 @@ with **Java 25**, **Java Swing**, **JDBC** and **MySQL 8.0**.
 
 Examorra uses two separate publication channels.
 
-| Channel | Contents | Intended access |
+| Channel | Contents | Access |
 |---|---|---|
-| **Source code** — this repository | Java source, SQL scripts, build files, technical docs, assets | **Private** |
+| **Source code** — this repository | Java source, SQL scripts, build files, technical docs, assets | Publicly readable, **proprietary** |
 | **Academic documentation** — `public-documentation/` | Abstract, architecture, database design, modules, testing, limitations, future scope | Prepared for public sharing |
 
-> **Private source-code repository — access restricted to authorised users.**
+> **Proprietary source code — readable, but not open source.**
 > https://github.com/Anex77/Examorra
 >
-> Access is granted by the repository owner only. Being able to read the
-> academic documentation does **not** grant access to the source code, and
-> downloading the documentation does **not** grant permission to modify,
-> redistribute or commercially exploit the author's original work.
+> The repository is publicly readable for evaluation and portfolio review.
+> Reading, cloning or downloading it does **not** grant permission to modify,
+> redistribute, republish, sell or commercially exploit the author's original
+> work. See [`LICENSE`](LICENSE).
 
 The public academic package is self-contained. A reader does not need access to
 this repository to understand the project. See
@@ -634,9 +634,10 @@ This is an academic project and **must not be deployed as-is**.
 9. **Desktop-only UI.** Windows open at fixed sizes; no mobile or tablet layout.
 10. **Working-directory dependency** for the campus gallery.
 11. **Thin JAR**, not standalone.
-12. **University assets.** Branding and campus photographs are retained in this
-    private repository but are not cleared for public redistribution; see
-    [`docs/third-party-assets.md`](docs/third-party-assets.md).
+12. **University assets.** Institutional branding and campus photographs are
+    retained in the repository at the owner's discretion. They are **not**
+    cleared for public redistribution and remain the property of their
+    respective owners; see [`docs/third-party-assets.md`](docs/third-party-assets.md).
 
 ---
 

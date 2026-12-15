@@ -396,26 +396,39 @@ audit instructions were received.
 | Secret in any Git commit | None |
 | Real credentials tracked by Git | None |
 
-### Publication blocker
+### Publication outcome
 
 The GitHub repository supplied by the owner,
-`https://github.com/Anex77/Examorra`, currently reports:
+`https://github.com/Anex77/Examorra`, reported **public** visibility with a
+single initial `README.md` commit (`9989d82`). The original brief asked for a
+private repository, and that conflict was raised with the owner before any push.
 
-- visibility: **public**
-- default branch: `main`
-- existing content: an initial `README.md` commit
+The owner reviewed the warning and chose to publish to the existing public
+repository. The push was therefore performed with the remote kept **public**.
 
-The brief requires a **private** repository and an empty remote. The intended
-repository name `examorra-online-examination-system` does not exist (HTTP 404).
-No push was performed and no visibility change was made.
+| Item | Value |
+|---|---|
+| Remote | `https://github.com/Anex77/Examorra.git` |
+| Visibility | **Public** (owner decision) |
+| Branch | `main` |
+| Push type | Fast-forward merge, **no force-push** |
+| Local commits published | `4f11f06`, `c05f103`, merge `afd4861` |
+| Existing remote commit preserved | `9989d82` |
+| Merge conflict | `README.md` add/add, resolved in favour of the project README |
 
-### Required owner action
+Nothing was rewritten, deleted or force-pushed on the remote. No collaborator
+was invited, no release or tag was created, and no GitHub Pages site was
+enabled.
 
-Either:
+### Consequence of the public visibility
 
-1. Change `Anex77/Examorra` to **private**, remove or accept the existing
-   README commit, and confirm; or
-2. Create a new empty **private** repository named `Examorra` after deleting or
-   renaming the current public one.
+Because the repository is public:
 
-Push must wait until one of these is confirmed.
+- the Java source code is publicly readable and cloneable;
+- the institutional branding and campus images are publicly accessible, even
+  though they are **not** cleared for public redistribution;
+- the intellectual-property protection now rests entirely on the custom
+  proprietary licence, not on repository access control.
+
+Credentials remain protected regardless of visibility: no real database
+password exists in any commit, and none is packaged in the JAR.
