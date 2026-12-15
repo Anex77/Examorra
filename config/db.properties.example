@@ -1,0 +1,16 @@
+# Copy this file to config/db.properties and fill in your local MySQL
+# settings. config/db.properties is ignored by git and is never packaged
+# into the built JAR.
+#
+# The application also accepts these environment variables, which take
+# precedence over this file:
+#   EXAMORRA_DB_URL
+#   EXAMORRA_DB_USER
+#   EXAMORRA_DB_PASSWORD
+#
+# A different file can be selected with:
+#   -Dexamorra.config=C:\path\to\db.properties
+
+db.url=jdbc:mysql://localhost:3306/examoraa
+db.user=your_username
+db.password=your_password

@@ -1,14 +1,40 @@
 # ------------------------------------------------------------------
 # Local secrets - never commit
 # ------------------------------------------------------------------
+# Real database configuration (outside Maven resources, never packaged)
+config/db.properties
+config/*.local.properties
+# Legacy location kept excluded in case an old checkout still has it
 src/main/resources/db.properties
 .env
+.env.*
+!.env.example
 
 # IntelliJ project settings (can contain local database credentials)
 .idea/
 
 # Archives and backups
 *.zip
+*.bak
+
+# Logs, temporary files and JVM crash dumps
+*.log
+*.tmp
+hs_err_pid*
+replay_pid*
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.jks
+id_rsa*
+id_ed25519*
+
+# Database dumps that may contain personal data
+database/*.dump
+database/*.data.sql
+*.sql.gz
 
 target/
 !.mvn/wrapper/maven-wrapper.jar

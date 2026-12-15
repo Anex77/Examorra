@@ -1,0 +1,147 @@
+# Third-party assets and attribution
+
+This document inventories the images, branding and software dependencies used
+by Examorra, and records their ownership status. It exists so that the
+repository does not claim ownership of material it does not own.
+
+## Ownership classification
+
+| Code | Meaning |
+|---|---|
+| **A** | Created by the author |
+| **B** | Third-party, used under a known licence |
+| **C** | University-owned or potentially university-owned |
+| **D** | Unknown ownership |
+
+The repository contains **no provenance metadata** (EXIF copyright, artist or
+source fields) for the photographic assets. Ownership below is assessed from
+the visible content, not from a licence file.
+
+---
+
+## 1. Image assets
+
+All image files are stored in `src/main/resources/images/`.
+
+### 1.1 Institutional branding
+
+| Asset | Location | Dimensions | Used by | Classification | Notes |
+|---|---|---|---|---|---|
+| `Loginframe-bg.png` | `src/main/resources/images/` | 1672×941 | `LoginFrame`, `SignupFrame`, `StudentDashboard`, `FacultyHomePage` | **C** — University-owned / potentially university-owned | Official Kristu Jayanti University branding: logo, name, "Learn Grow Belong", campus photograph and institutional statistics. |
+| `Dsbanner.png` | `src/main/resources/images/` | 2166×620 | Dashboard and module banners in 11 frames | **C** — University-owned / potentially university-owned | Official branding: university name, crest, "Light and Prosperity" motto, campus photograph, established year. |
+
+**Concern:** both files contain the university's name, crest/logo and official
+tagline. They are not authored by the project owner and are not covered by this
+project's licence. Publishing them in a public repository may constitute
+trademark and copyright use without permission.
+
+**Recommended action:** obtain written permission from the university, or
+replace both images with original, neutral artwork before making the repository
+public. Do not delete them silently.
+
+### 1.2 Campus gallery photographs
+
+`StudentDashboard` and `FacultyHomePage` build a "University Campus Gallery" by
+listing every image in `src/main/resources/images/` except the two banners.
+The 20 files below are therefore all displayed in the application.
+
+| Asset | Location | Dimensions | Classification | Recommended action |
+|---|---|---|---|---|
+| `ds1.jpg` | `src/main/resources/images/` | 515×388 | **C/D** — depicts university buildings; source not recorded | Replace with licensed/original photography or obtain permission |
+| `ds2.jpg` | `src/main/resources/images/` | 335×597 | **C/D** | Replace or obtain permission |
+| `ds3.jpg` | `src/main/resources/images/` | 678×452 | **C/D** | Replace or obtain permission |
+| `ds4.jpg` | `src/main/resources/images/` | 671×298 | **C/D** | Replace or obtain permission |
+| `ds5.jpg` | `src/main/resources/images/` | 448×301 | **C/D** | Replace or obtain permission |
+| `ds6.jpg` | `src/main/resources/images/` | 335×597 | **C/D** | Replace or obtain permission |
+| `ds7.jpg` | `src/main/resources/images/` | 738×414 | **C/D** | Replace or obtain permission |
+| `ds8.jpg` | `src/main/resources/images/` | 736×416 | **C/D** | Replace or obtain permission |
+| `ds9.jpg` | `src/main/resources/images/` | 738×414 | **C/D** | Replace or obtain permission |
+| `ds10.jpg` | `src/main/resources/images/` | 678×452 | **C/D** | Replace or obtain permission |
+| `ds11.jpg` | `src/main/resources/images/` | 738×408 | **C/D** | Replace or obtain permission |
+| `ds12.jpg` | `src/main/resources/images/` | 2048×1012 | **C/D** | Replace or obtain permission |
+| `ds13.jpg` | `src/main/resources/images/` | 750×500 | **C/D** | Replace or obtain permission |
+| `ds14.jpg` | `src/main/resources/images/` | 671×298 | **C/D** | Replace or obtain permission |
+| `ds15.jpg` | `src/main/resources/images/` | 335×597 | **C/D** | Replace or obtain permission |
+| `ds16.jpg` | `src/main/resources/images/` | 639×426 | **C/D** | Replace or obtain permission |
+| `ds17.jpg` | `src/main/resources/images/` | 387×516 | **C/D** | Replace or obtain permission |
+| `ds18.jpg` | `src/main/resources/images/` | 678×452 | **C/D** | Replace or obtain permission |
+| `ds19.jpg` | `src/main/resources/images/` | 678×452 | **C/D** | Replace or obtain permission |
+| `ds20.jpg` | `src/main/resources/images/` | 1672×478 | **C/D** | Replace or obtain permission |
+
+**Concern:** the photographs show identifiable campus buildings. Even where a
+photograph was taken by the author, the depicted building and any visible
+branding may be subject to the institution's rights. Where the photographs were
+downloaded from the university website or social media, their licence is
+unknown.
+
+**Recommended action:** replace the gallery with photographs the author created
+and owns, or images under a licence that permits redistribution (for example
+CC0/public-domain images), and record the source of each file.
+
+### 1.3 Author-created diagrams
+
+The following diagrams were generated by the author from the verified database
+schema and application workflows. They contain no third-party artwork.
+
+| Asset | Location | Classification |
+|---|---|---|
+| `architecture.png` | `docs/screenshots/` | **A** |
+| `er-diagram.png` | `docs/screenshots/` | **A** |
+| `workflow-student.png` | `docs/screenshots/` | **A** |
+| `workflow-faculty.png` | `docs/screenshots/` | **A** |
+| `workflow-admin.png` | `docs/screenshots/` | **A** |
+| `workflow-exam-attempt.png` | `docs/screenshots/` | **A** |
+
+---
+
+## 2. Third-party software
+
+| Dependency | Version | Licence | Used for |
+|---|---|---|---|
+| Java SE / OpenJDK (Temurin) | 25 | GPL v2 with Classpath Exception | Language and runtime |
+| Apache Maven | 3.9.16 | Apache License 2.0 | Build |
+| FlatLaf | 3.7.1 | Apache License 2.0 | Swing look and feel |
+| MySQL Connector/J | 9.7.0 | GPL v2 with Universal FOSS Exception | JDBC driver |
+| webp-imageio (Sejda) | 0.1.6 | Apache License 2.0 | WebP image decoding |
+| MySQL Server | 8.0.46 | GPL v2 | Database server |
+
+These components remain under their own licences. The proprietary licence in
+this repository applies only to the author's original code and documentation;
+it does not override or replace the licences of these dependencies.
+
+---
+
+## 3. Fonts, icons and media
+
+- The application uses the JDK's built-in fonts and the FlatLaf default font.
+  No external font file is distributed.
+- No external icon set is distributed. Interface symbols are text glyphs and
+  standard Swing components.
+- No audio, video or downloadable media is included.
+
+---
+
+## 4. Trademarks and institutional names
+
+"Kristu Jayanti University", its crest, logo, motto and campus imagery are the
+property of their respective owners. Their appearance in this project is for
+educational demonstration only and does not imply affiliation, sponsorship,
+endorsement or institutional ownership of the software.
+
+The project owner claims no rights in these marks or images.
+
+---
+
+## 5. Publication recommendation
+
+Before switching the repository to **public**:
+
+1. Replace or obtain written permission for `Loginframe-bg.png` and
+   `Dsbanner.png`.
+2. Replace or obtain written permission for the 20 `ds*.jpg` campus
+   photographs.
+3. Record the source and licence of every replacement image in this file.
+4. Keep the university independence disclaimer in the README.
+
+Until those steps are complete, the code can be published, but the image set
+should be treated as **not cleared for public redistribution**.

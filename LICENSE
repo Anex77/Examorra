@@ -1,0 +1,188 @@
+PROPRIETARY LICENCE
+===================
+
+Copyright (c) 2026 Anex. All Rights Reserved.
+
+
+1. PARTIES AND SCOPE
+--------------------
+
+This licence ("Licence") governs the use of the Examorra project, including
+its original source code, documentation, diagrams and other original
+materials created by the copyright owner (together, "the Work").
+
+The copyright owner is Anex ("the Author", "the Copyright Owner").
+
+By accessing, downloading, copying or running the Work, you agree to the
+terms of this Licence. If you do not agree, you must not access, download,
+copy or run the Work.
+
+This is a proprietary licence. It is not an open-source licence and has not
+been approved by the Open Source Initiative (OSI) or any similar body.
+
+
+2. OWNERSHIP
+------------
+
+The Author retains all right, title and interest in and to the Work,
+including all copyright, moral rights and other intellectual property
+rights in the original source code, documentation, diagrams, text and
+original visual assets created by the Author.
+
+No ownership, title or interest in the Work is transferred to you. This
+Licence grants only the limited permission expressly described in Section 3.
+
+You must not claim authorship, ownership or co-authorship of the Work, in
+whole or in part, and must not represent the Work as your own.
+
+
+3. PERMITTED ACTIVITIES
+-----------------------
+
+Subject to your compliance with this Licence, you are permitted to:
+
+  (a) view the source code and documentation of the Work on a public
+      repository hosting service;
+
+  (b) download a copy of the Work for personal, non-commercial evaluation;
+
+  (c) run the Work locally on your own device for personal evaluation,
+      learning and demonstration purposes;
+
+  (d) read and study the source code in order to understand how the Work
+      operates.
+
+These permissions are limited, revocable and non-exclusive. They do not
+include any right to use the Work in a commercial product or service.
+
+
+4. PROHIBITED ACTIVITIES
+------------------------
+
+Without prior written permission from the Copyright Owner, you are NOT
+authorised to:
+
+  (a) modify, adapt, translate or alter the original source code or any
+      other part of the Work;
+
+  (b) create derivative works based on the Work, including forks, ports,
+      adaptations, translations or modified distributions;
+
+  (c) redistribute, republish, sublicense, upload, publish or otherwise
+      make the Work available to any third party, in whole or in part,
+      whether for free or for payment;
+
+  (d) sell, rent, lease, license or commercially exploit the Work or any
+      part of it;
+
+  (e) incorporate the Work, in whole or in part, into another product,
+      service, repository or deliverable;
+
+  (f) claim ownership of the Author's original work, or present it as your
+      own work or as the work of another person;
+
+  (g) remove, alter, obscure or circumvent any copyright notice, licence
+      notice, attribution notice or proprietary marking contained in or
+      displayed by the Work;
+
+  (h) use the Work in a way that suggests endorsement, sponsorship,
+      affiliation or approval by the Author where none exists.
+
+Nothing in this Licence grants you any right to use the Author's name,
+likeness, personal details or identity for promotional purposes.
+
+
+5. THIRD-PARTY MATERIALS
+------------------------
+
+The Work may include, depend on, reference or be distributed alongside
+third-party materials, including but not limited to:
+
+  - third-party Java libraries and their transitive dependencies;
+  - third-party images, photographs, logos, icons, fonts or media;
+  - institutional names, trademarks or branding;
+  - other content owned by third parties.
+
+This Licence does NOT grant you any rights in any third-party material.
+Third-party libraries remain governed by their own licences, and third-party
+images, logos, trademarks and other content remain the property of their
+respective owners.
+
+Where the Work references or includes third-party material, the Author does
+not claim ownership of that material. You are responsible for complying with
+the applicable third-party terms if you use the Work.
+
+See the repository documentation for attribution and asset notes.
+
+
+6. NO WARRANTY
+--------------
+
+The Work is provided "AS IS" and "AS AVAILABLE", without warranty of any
+kind, whether express, implied or statutory, including but not limited to
+warranties of merchantability, fitness for a particular purpose,
+non-infringement, accuracy, completeness, reliability or uninterrupted
+operation.
+
+The Author does not warrant that the Work is free of defects, errors,
+security vulnerabilities or interruptions, or that it will meet your
+requirements.
+
+You use the Work entirely at your own risk.
+
+
+7. LIMITATION OF LIABILITY
+--------------------------
+
+To the maximum extent permitted by applicable law, the Author shall not be
+liable for any direct, indirect, incidental, special, consequential,
+exemplary or punitive damages, or for any loss of data, profits, revenue,
+goodwill or business opportunity, arising out of or in connection with the
+Work or this Licence, even if the Author has been advised of the possibility
+of such damages.
+
+Nothing in this Licence excludes or limits liability that cannot be excluded
+or limited under applicable law.
+
+
+8. TERMINATION
+--------------
+
+This Licence terminates automatically, without notice, if you breach any of
+its terms.
+
+On termination, you must immediately stop using the Work and destroy or
+delete all copies of the Work in your possession or control, except copies
+required to be retained by applicable law.
+
+Sections 2, 4, 5, 6, 7, 8 and 9 survive termination.
+
+
+9. GENERAL
+----------
+
+This Licence does not transfer any rights other than those expressly granted
+in Section 3. All rights not expressly granted are reserved by the Author.
+
+If any provision of this Licence is held to be unenforceable, that provision
+shall be limited or severed to the minimum extent necessary, and the
+remaining provisions shall remain in full force and effect.
+
+This Licence does not override, replace or limit any applicable platform
+terms of service, third-party licences or mandatory rights under applicable
+law. It operates only to the extent permitted by those terms and laws.
+
+This Licence may be updated by the Copyright Owner in future releases of the
+Work. The version of the Licence distributed with a given copy of the Work
+governs that copy.
+
+
+10. CONTACT
+-----------
+
+For permission requests, licensing enquiries or questions about this
+Licence, contact the Copyright Owner through the GitHub profile associated
+with the public repository of the Work.
+
+
+Copyright (c) 2026 Anex. All Rights Reserved.

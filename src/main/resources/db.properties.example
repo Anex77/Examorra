@@ -1,6 +1,0 @@
-# Copy this file to db.properties and fill in your local MySQL settings.
-# db.properties is ignored by git and must never be committed.
-
-db.url=jdbc:mysql://localhost:3306/examoraa
-db.user=root
-db.password=YOUR_MYSQL_PASSWORD
